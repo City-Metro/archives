@@ -19,6 +19,17 @@ window.ARCHIVE_SITES = [
       { v: "v3", label: "Version 3" }
     ]
   },
+   {
+    slug: "mobile",
+    title: "City Metro App",
+    desc: "Archived versions of the City Metro app.",
+    tags: ["mobile", "app", "transit"],
+    live: "https://mobile.citymetro.xyz",
+    versions: [
+      { v: "v2", label: "Version 2" },
+      { v: "v1", label: "Version 1" }
+    ]
+  },
   {
     slug: "police",
     title: "Transit Police",
