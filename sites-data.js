@@ -75,7 +75,7 @@ window.ARCHIVE_SITES = [
     ]
   },
   {
-    slug: "map",
+    slug: "maps",
     title: "Maps",
     desc: "Archived versions of the City Metro maps.",
     tags: ["maps"],
