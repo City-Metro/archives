@@ -58,6 +58,7 @@ window.ARCHIVE_SITES = [
     tags: ["brickpass"],
     live: "https://mybrickpass.citymetro.xyz",
     versions: [
+       { v: "v3", label: "Version 4" },
       { v: "v3", label: "Version 3" },
       { v: "v2", label: "Version 2" },
       { v: "v1", label: "Version 1" }
@@ -91,6 +92,8 @@ window.ARCHIVE_SITES = [
     tags: ["trip", "planner", "rail", "bus"],
     live: "https://trip-planner.citymetro.xyz",
     versions: [
+       { v: "v6", label: "Version 5-6" },
+       { v: "v6", label: "Version 4" },
       { v: "v3", label: "Version 3" },
       { v: "v2", label: "Version 2" },
       { v: "v1", label: "Version 1" }
